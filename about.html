@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn how the MeasureLab Google Analytics 4 experiment tracks website interactions.">
+  <meta name="theme-color" content="#f7f8f4">
+  <title>About | MeasureLab — GA4 Experiment</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Google Analytics 4: original measurement ID retained -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5H3J649FK3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-5H3J649FK3');
+  </script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="MeasureLab home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Measure<span class="brand-accent">Lab</span></span></a>
+      <nav aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Overview</a>
+        <a class="nav-link active" href="about.html" aria-current="page">About</a>
+      </nav>
+      <a class="header-action" href="index.html#experiment">Explore lab <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="container about-hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> ABOUT THE EXPERIMENT</div>
+        <h1>From clicks to <span>insights.</span></h1>
+        <p class="hero-description">MeasureLab is a small, practical website created to demonstrate how Google Analytics 4 connects user actions with measurable engagement.</p>
+        <a class="button button-primary" href="index.html">Return to overview <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="about-panel">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> EXPERIMENT WORKFLOW</div>
+        <ol class="workflow">
+          <li><span class="step" aria-hidden="true">1</span><div><strong>Visit a page</strong><p>Open the overview or about page.</p></div></li>
+          <li><span class="step" aria-hidden="true">2</span><div><strong>Interact with the site</strong><p>Click Learn more or trigger a test event.</p></div></li>
+          <li><span class="step" aria-hidden="true">3</span><div><strong>Observe the results</strong><p>Review collected events in your GA4 property.</p></div></li>
+        </ol>
+      </div>
+    </section>
+    <section class="experiment-section">
+      <div class="container">
+        <div class="section-heading"><div><h2>What we're measuring</h2><p>Understand the purpose behind each interaction.</p></div></div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon icon-pages" aria-hidden="true"><i></i></div>
+            <h3>Navigation</h3>
+            <p>GA4 is configured on both pages. Page visits can generate <code>page_view</code> events, allowing navigation to be studied.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon icon-click" aria-hidden="true"><i></i></div>
+            <h3>Custom events</h3>
+            <p>The Learn more button sends the original <code>button_click</code> event with <code>button_name: learn_more</code>. The test button uses <code>test_event</code> as its button name.</p>
+          </article>
+          <article class="feature-card" id="engagement">
+            <div class="feature-icon icon-time" aria-hidden="true"><i></i></div>
+            <h3>Engagement</h3>
+            <p>Engagement reports help you understand how visitors spend time on the site and whether their sessions are engaged. This second page supports testing navigation and bounce rate.</p>
+          </article>
+        </div>
+        <div class="information-note">
+          <div><h3>Analytics information</h3><p>This experiment uses Google Analytics 4. It may collect website usage and interaction data when the analytics tag is available. The dashboard on the overview is illustrative, not a live report.</p></div>
+          <a class="text-link" href="index.html#experiment">Try the experiment <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Measure<span class="brand-accent">Lab</span></span></a>
+      <p>Google Analytics 4 learning project</p>
+      <a href="about.html">About &amp; analytics information</a>
+    </div>
+  </footer>
+</body>
+</html>
